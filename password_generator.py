@@ -24,7 +24,6 @@ def generating_password(platform, pass_len):
         file1.write(f"platform: {platform}\npassword: {password}\n")
     return f"platform: {platform}, password: {password}"
 
-
 if __name__ == "__main__":
     print(print_params())
     print(generating_password("test2", "fg"))
